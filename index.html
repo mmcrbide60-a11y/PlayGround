@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090914">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><text y=%2228%22 font-size=%2228%22 fill=%22%23f3cb6a%22>✦</text></svg>">
+  <title>DARK WORLD — A Turn-Based Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topline">
+      <div class="brand"><span class="brand-mark">✦</span><span>DARK WORLD</span><span class="edition">A TURN-BASED BATTLE</span></div>
+      <div class="top-note"><span class="live-dot"></span> THE KINGDOM OF SPADES</div>
+    </header>
+    <section class="game-frame" aria-label="Dark World battle game">
+      <canvas id="game" width="960" height="600" aria-label="Battle arena. Use arrow keys or WASD to move, Enter or Z to select, Escape or X to cancel."></canvas>
+      <div class="mobile-pad" aria-label="Touch controls">
+        <div class="dpad">
+          <button data-key="ArrowUp" aria-label="Move up">▲</button>
+          <button data-key="ArrowLeft" aria-label="Move left">◀</button>
+          <button data-key="ArrowDown" aria-label="Move down">▼</button>
+          <button data-key="ArrowRight" aria-label="Move right">▶</button>
+        </div>
+        <div class="touch-actions"><button data-key="Escape">BACK</button><button data-key="Enter">SELECT</button></div>
+      </div>
+    </section>
+    <footer class="underbar"><span><i class="keycap">↑ ↓ ← →</i> MOVE <i class="keycap">ENTER</i> SELECT <i class="keycap">ESC</i> BACK</span><span class="footer-right">Kris, Susie and Ralsei stand together <b>✦</b></span></footer>
+    <p class="mobile-hint">Touch the arrows to move · SELECT to confirm</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
